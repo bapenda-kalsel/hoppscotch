@@ -53,7 +53,7 @@
     "lodash-es": "4.18.1",
     "papaparse": "5.6.0",
     "qs": "6.15.3",
-    "semver": "7.8.5",
+    "semver": "7.8.6",
     "tough-cookie": "6.0.2",
     "verzod": "0.4.0",
     "xmlbuilder2": "4.0.3",
