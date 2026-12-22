@@ -39,7 +39,7 @@
     "ts-node-dev": "2.0.0",
     "unplugin-vue-components": "30.0.0",
     "vue": "3.5.41",
-    "vue-i18n": "11.4.8",
+    "vue-i18n": "11.4.22",
     "vue-router": "4.6.4",
     "vue-tippy": "6.7.1"
   },
