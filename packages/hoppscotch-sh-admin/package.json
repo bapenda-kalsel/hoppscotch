@@ -24,7 +24,7 @@
     "@urql/exchange-auth": "3.0.0",
     "@urql/vue": "2.1.1",
     "@vueuse/core": "14.4.0",
-    "axios": "1.19.0",
+    "axios": "1.22.0",
     "cors": "2.8.6",
     "date-fns": "4.4.0",
     "fp-ts": "2.16.11",
